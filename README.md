@@ -12,6 +12,19 @@ latexmk -xelatex dahlke_ross_cv.tex
 via the `.aux` file, so latexmk's normal "rerun until `.aux` is stable" loop settles
 them (usually two passes). Clean all artifacts with `latexmk -C`.
 
+## Short CVs for grants
+
+Some funders cap the CV length. The five-page CV builds from the same section files, so
+it stays current with the full CV:
+
+```bash
+latexmk -xelatex dahlke_ross_cv_5page.tex
+```
+
+It drops Presentations, Professional Experience, the peer review list, and directed
+study. The full CV is the only one posted on the website; the short CVs are for grant
+uploads only (first used for the Russell Sage Foundation LOI, October 2026).
+
 ## Dependencies
 
 - A TeX distribution with **XeLaTeX** (TinyTeX is fine). No biber/biblatex needed.
@@ -28,6 +41,8 @@ them (usually two passes). Clean all artifacts with `latexmk -C`.
 - `latexmkrc` — forces XeLaTeX.
 - `sections/` — one `.tex` file per CV section.
 - `dahlke_ross_cv.pdf` — the built CV (committed).
+- `dahlke_ross_cv_5page.tex` / `.pdf` — the five-page grant CV (committed); sets the
+  class option `fivepage`, which skips the sections listed above.
 
 See `CLAUDE.md` for the full document architecture and authoring workflows.
 

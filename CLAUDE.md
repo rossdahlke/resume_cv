@@ -20,6 +20,7 @@ This repo holds Ross Dahlke's academic CV, hand-authored in **pure LaTeX** again
 - `latexmkrc` — pins the build to XeLaTeX (no biber).
 - `sections/*.tex` — one file per CV section (`appointments`, `education`, `awards`, `publications`, `funding`, `presentations`, `teaching`, `advising`, `service`, `experience`).
 - `dahlke_ross_cv.pdf` — the built CV (committed).
+- `dahlke_ross_cv_5page.tex` / `.pdf` — five-page grant CV. Passes the class option `fivepage`, which `\ifcvfivepage` guards in `dahlke_ross_cv.tex`, `sections/service.tex` (Peer Review) and `sections/advising.tex` (Directed Study). Rebuild it whenever the full CV changes and confirm it is still five pages. **Never copy it to the website**; only the full CV goes to `personal-website/public/cv/`.
 - `fonts/` — gitignored, unused by the Termes-based build.
 - `reference/peer-cvs/` — gitignored. Local-only copies of UW–Madison colleagues' CVs (Kim, Shah, Wagner, Yang, Rojas, McLeod, Riddle) kept as formatting reference for the tenure-CV layout; never tracked or redistributed.
 

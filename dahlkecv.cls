@@ -1,6 +1,11 @@
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesClass{dahlkecv}[2026/04/15 Academic CV class for Ross Dahlke]
 
+% Option `fivepage` builds the abbreviated CV for funders that cap CVs at five pages.
+\newif\ifcvfivepage
+\DeclareOption{fivepage}{\cvfivepagetrue}
+\ProcessOptions\relax
+
 \LoadClass[11pt]{article}
 
 \RequirePackage[letterpaper,margin=0.85in,top=0.85in,bottom=0.9in]{geometry}
